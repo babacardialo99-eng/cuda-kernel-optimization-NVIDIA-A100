@@ -1,15 +1,5 @@
-// Linear forward: output[b, o] = sum_i input[b, i] * weight[o, i] + bias[o]
-//
-//   input  (batch_size,  input_size)   row-major
-//   weight (output_size, input_size)   row-major, as in torch.nn.Linear
-//   bias   (output_size)
-//   output (batch_size, output_size)  row-major
-//
-// This is the naive kernel from Project 1. It is correct but slow. Make it as
-// fast as you can: you may change the kernel, add kernels and helper
-// functions, and change how linear_forward launches them. Keep the signature
-// of linear_forward: bindings.cpp and benchmark.py call it.
-//
+
+
 // Rules: FP32 arithmetic on CUDA cores only. No cuBLAS, cuDNN, CUTLASS,
 // tensor cores (wmma/mma), TF32, or PyTorch math (torch::matmul, at::addmm, ...).
 
