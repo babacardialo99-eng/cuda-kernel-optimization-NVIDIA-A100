@@ -1,12 +1,4 @@
-// ReLU backward: grad_input[i] = grad_output[i] if input[i] > 0, else 0
-//
-// This is the naive kernel from Project 1. It is correct, and this operation
-// is limited by memory bandwidth, not arithmetic. Make it move bytes as fast
-// as the GPU allows: you may change the kernel, add kernels and helper
-// functions, and change how relu_backward launches them. Keep the signature
-// of relu_backward: bindings.cpp and benchmark.py call it.
-// :
-// Rules: no PyTorch math (torch::where, torch::relu, at::threshold_backward, ...).
+
 
 #include <torch/extension.h>
 #include <cuda_runtime.h>
